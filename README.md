@@ -116,15 +116,16 @@ I am interested in using AI tools and Large Language Models to support software 
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rayan9brx&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayan9brx&layout=compact&theme=radical&hide_border=true" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats-rayan-e6da.vercel.app/api?username=rayan9brx&show_icons=true&theme=radical&hide_border=true" />
+  <img height="170" alt="Most used languages" src="https://github-readme-stats-rayan-e6da.vercel.app/api/top-langs/?username=rayan9brx&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=rayan9brx&theme=radical&hide_border=true" />
 </p>
-
 
 
 ## 📫 Contact
