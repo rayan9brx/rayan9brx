@@ -113,9 +113,6 @@ I am interested in using AI tools and Large Language Models to support software 
 * Intermediate Predictive Analytics in Python — DataCamp
 * Data Manipulation with pandas — DataCamp
 
-
-## 📊 GitHub Stats
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -126,7 +123,6 @@ I am interested in using AI tools and Large Language Models to support software 
 <p align="center">
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=rayan9brx&theme=radical&hide_border=true" />
 </p>
-
 
 ## 📫 Contact
 
